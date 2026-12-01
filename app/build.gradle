@@ -1,0 +1,18 @@
+
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.alemu.phonesync'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.alemu.phonesync'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+}
